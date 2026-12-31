@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Event photo placeholder">
+  <rect width="800" height="450" fill="#E8F0FA"/>
+  <rect x="24" y="24" width="752" height="402" rx="16" fill="none" stroke="#0B3A82" stroke-width="2" stroke-dasharray="10 8"/>
+  <circle cx="400" cy="190" r="46" fill="#0B3A82"/>
+  <path d="M378 190h44M400 168v44" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <text x="400" y="270" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="22" fill="#0B3A82">活动照片待理事会批准</text>
+  <text x="400" y="302" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" fill="#3D5A80">Photo pending board approval</text>
+</svg>
