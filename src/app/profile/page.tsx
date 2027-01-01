@@ -15,13 +15,20 @@ export default function ProfilePage() {
   const [profile, setProfile] = useState<AlumniProfile | null>(null);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
+  const [loadError, setLoadError] = useState(false);
 
   useEffect(() => {
     if (!user) {
       setProfile(null);
+      setLoadError(false);
       return;
     }
-    void loadProfile(user.uid, user.displayName).then(setProfile);
+    setLoadError(false);
+    void loadProfile(user.uid, user.displayName)
+      .then(setProfile)
+      .catch(() => {
+        setLoadError(true);
+      });
   }, [user]);
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
@@ -58,6 +65,8 @@ export default function ProfilePage() {
               {tx("navSignIn")}
             </Link>
           </div>
+        ) : loadError ? (
+          <p className="text-sm text-red-700">{tx("profileError")}</p>
         ) : !profile ? (
           <p>{tx("loading")}</p>
         ) : (

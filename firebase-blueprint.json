@@ -1,0 +1,134 @@
+{
+  "entities": {
+    "AlumniProfile": {
+      "title": "Alumni Profile",
+      "description": "Opt-in alumni directory profile owned by an authenticated user.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the profile owner (immutable)."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Public display name.",
+          "maxLength": 80
+        },
+        "classYear": {
+          "type": "string",
+          "description": "ZJU class or graduation year.",
+          "maxLength": 16
+        },
+        "college": {
+          "type": "string",
+          "description": "ZJU college or school.",
+          "maxLength": 80
+        },
+        "industry": {
+          "type": "string",
+          "description": "Professional industry or field.",
+          "maxLength": 80
+        },
+        "city": {
+          "type": "string",
+          "description": "City or metro area.",
+          "maxLength": 80
+        },
+        "linkedin": {
+          "type": "string",
+          "description": "Optional HTTPS LinkedIn profile URL (empty string if omitted).",
+          "maxLength": 200,
+          "pattern": "^$|^https://(www\\.)?linkedin\\.com(/.*)?$"
+        },
+        "visible": {
+          "type": "boolean",
+          "description": "Whether the profile is visible in the signed-in alumni directory."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last update."
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "classYear",
+        "college",
+        "industry",
+        "city",
+        "linkedin",
+        "visible",
+        "updatedAt"
+      ]
+    },
+    "MembershipInquiry": {
+      "title": "Membership Inquiry",
+      "description": "Public write-only membership interest inquiry submitted from the Join page.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Applicant full name.",
+          "maxLength": 80
+        },
+        "email": {
+          "type": "string",
+          "description": "Applicant email address.",
+          "maxLength": 120,
+          "pattern": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$"
+        },
+        "classYear": {
+          "type": "string",
+          "description": "Optional ZJU class year.",
+          "maxLength": 16
+        },
+        "college": {
+          "type": "string",
+          "description": "Optional ZJU college or school.",
+          "maxLength": 80
+        },
+        "city": {
+          "type": "string",
+          "description": "Optional city or metro area.",
+          "maxLength": 80
+        },
+        "message": {
+          "type": "string",
+          "description": "Optional inquiry message.",
+          "maxLength": 2000
+        },
+        "locale": {
+          "type": "string",
+          "enum": ["zh", "en"],
+          "description": "Language active when submitting the form."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the inquiry was created."
+        }
+      },
+      "required": [
+        "name",
+        "email",
+        "classYear",
+        "college",
+        "city",
+        "message",
+        "locale",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/profiles/{userId}": {
+      "schema": "AlumniProfile",
+      "description": "Opt-in alumni directory profiles readable by signed-in users when visible == true or by the owner."
+    },
+    "/membershipInquiries/{inquiryId}": {
+      "schema": "MembershipInquiry",
+      "description": "Write-only public membership interest submissions; clients cannot read, update, or delete."
+    }
+  }
+}

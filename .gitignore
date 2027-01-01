@@ -39,6 +39,7 @@ ui-debug.log
 
 # firebase
 .firebase/
+firebase-applet-config.json
 
 # typescript
 *.tsbuildinfo

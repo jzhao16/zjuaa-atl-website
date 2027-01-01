@@ -13,15 +13,22 @@ export default function DirectoryPage() {
   const { user, loading } = useAuth();
   const [profiles, setProfiles] = useState<AlumniProfile[]>([]);
   const [ready, setReady] = useState(false);
+  const [loadError, setLoadError] = useState(false);
 
   useEffect(() => {
     if (!user) {
       setProfiles([]);
+      setLoadError(false);
       setReady(true);
       return;
     }
+    setLoadError(false);
     void listDirectory()
       .then(setProfiles)
+      .catch(() => {
+        setProfiles([]);
+        setLoadError(true);
+      })
       .finally(() => setReady(true));
   }, [user]);
 
@@ -41,6 +48,8 @@ export default function DirectoryPage() {
               {tx("navSignIn")}
             </Link>
           </div>
+        ) : loadError ? (
+          <p className="text-sm text-red-700">{tx("formError")}</p>
         ) : profiles.length === 0 ? (
           <p>{tx("directoryEmpty")}</p>
         ) : (

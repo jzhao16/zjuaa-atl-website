@@ -84,6 +84,7 @@ export default function JoinPage() {
               {tx("fieldName")}
               <input
                 name="name"
+                maxLength={80}
                 required
                 className="mt-1 w-full rounded-lg border border-zju-line px-3 py-2"
               />
@@ -93,6 +94,7 @@ export default function JoinPage() {
               <input
                 name="email"
                 type="email"
+                maxLength={120}
                 required
                 className="mt-1 w-full rounded-lg border border-zju-line px-3 py-2"
               />
@@ -101,6 +103,7 @@ export default function JoinPage() {
               {tx("fieldClassYear")}
               <input
                 name="classYear"
+                maxLength={16}
                 className="mt-1 w-full rounded-lg border border-zju-line px-3 py-2"
               />
             </label>
@@ -108,6 +111,7 @@ export default function JoinPage() {
               {tx("fieldCollege")}
               <input
                 name="college"
+                maxLength={80}
                 className="mt-1 w-full rounded-lg border border-zju-line px-3 py-2"
               />
             </label>
@@ -115,6 +119,7 @@ export default function JoinPage() {
               {tx("fieldCity")}
               <input
                 name="city"
+                maxLength={80}
                 className="mt-1 w-full rounded-lg border border-zju-line px-3 py-2"
               />
             </label>
@@ -122,6 +127,7 @@ export default function JoinPage() {
               {tx("fieldMessage")}
               <textarea
                 name="message"
+                maxLength={2000}
                 rows={4}
                 className="mt-1 w-full rounded-lg border border-zju-line px-3 py-2"
               />
