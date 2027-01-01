@@ -19,6 +19,9 @@ export const firebaseConfig = {
   appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID || "",
 };
 
+export const firestoreDatabaseId =
+  process.env.NEXT_PUBLIC_FIREBASE_DATABASE_ID || "";
+
 export const association = {
   nameZh: "佐治亚浙大校友会",
   nameEn: "Zhejiang University Alumni Association of Georgia",

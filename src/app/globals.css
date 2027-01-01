@@ -20,8 +20,7 @@
   --color-zju-ink: var(--zju-ink);
   --color-zju-muted: var(--zju-muted);
   --color-zju-line: var(--zju-line);
-  --font-sans: var(--font-noto-sans-sc), var(--font-noto-sans), "Noto Sans SC",
-    "Noto Sans", sans-serif;
+  --font-sans: "Noto Sans SC", "Noto Sans", system-ui, -apple-system, sans-serif;
 }
 
 body {

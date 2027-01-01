@@ -34,14 +34,6 @@ export function sanitizeProfile(
 
 export function isValidLinkedIn(url: string): boolean {
   if (!url) return true;
-  try {
-    const parsed = new URL(url);
-    return (
-      parsed.protocol === "https:" &&
-      (parsed.hostname === "linkedin.com" ||
-        parsed.hostname === "www.linkedin.com")
-    );
-  } catch {
-    return false;
-  }
+  if (url.length > 200) return false;
+  return /^https:\/\/(www\.)?linkedin\.com(\/[^\s]*)?$/.test(url);
 }

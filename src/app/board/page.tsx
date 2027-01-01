@@ -33,15 +33,6 @@ export default function BoardPage() {
                 </p>
               </div>
             ))}
-            <div className="rounded-2xl border border-zju-line bg-white p-5 md:col-span-2">
-              <p className="text-sm text-zju-muted">
-                {tx("jingRole")} · {tx("publishedProfile")}
-              </p>
-              <h3 className="mt-2 text-xl font-semibold text-zju-navy">
-                {tx("jingName")}
-              </h3>
-              <p className="mt-3 leading-7">{tx("jingBio")}</p>
-            </div>
           </div>
         </section>
 

@@ -82,18 +82,13 @@ export const messages = {
     partnersLabel: "合作方",
     boardTitle: "理事会",
     boardLead:
-      "现任理事会名单待确认。除已提交公开简介的理事外，其余席位暂以占位显示。历史职务不代表现任领导。",
+      "现任理事会名单待确认，各席位暂以占位显示。历史职务不代表现任领导。",
     currentBoard: "现任理事会",
     placeholderRole: "待公布",
     rolePresident: "会长",
     roleVicePresident: "副会长",
     roleSecretary: "秘书长",
     roleBoard: "理事",
-    publishedProfile: "已提交公开简介",
-    jingName: "赵竞 / Jing Zhao",
-    jingRole: "理事",
-    jingBio:
-      "Jing Zhao graduated from Zhejiang University's Chu Kochen Honors College in 2011 with a B.S. in Chemistry as part of the Class of 2007, and earned his Ph.D. in Physical Chemistry from North Carolina State University in 2016. He is currently a Senior Data Science Manager at a fintech company and a board member of ZJUAA-ATL. In his spare time, he enjoys playing table tennis and building apps with AI.",
     proposedStructure: "2027 年拟议分工",
     proposedStructureLead:
       "以下分工来自讨论稿，待新一届理事会确认。",
@@ -243,18 +238,13 @@ export const messages = {
     partnersLabel: "Partners",
     boardTitle: "Board",
     boardLead:
-      "The current board roster is still being confirmed. Seats other than the published board-member profile are placeholders. Historical roles are not current leadership.",
+      "The current board roster is still being confirmed. Seats are currently shown as placeholders. Historical roles are not current leadership.",
     currentBoard: "Current board",
     placeholderRole: "To be announced",
     rolePresident: "President",
     roleVicePresident: "Vice President",
     roleSecretary: "Secretary",
     roleBoard: "Board Member",
-    publishedProfile: "Profile submitted for publication",
-    jingName: "Jing Zhao / 赵竞",
-    jingRole: "Board Member",
-    jingBio:
-      "Jing Zhao graduated from Zhejiang University's Chu Kochen Honors College in 2011 with a B.S. in Chemistry as part of the Class of 2007, and earned his Ph.D. in Physical Chemistry from North Carolina State University in 2016. He is currently a Senior Data Science Manager at a fintech company and a board member of ZJUAA-ATL. In his spare time, he enjoys playing table tennis and building apps with AI.",
     proposedStructure: "Proposed 2027 roles",
     proposedStructureLead:
       "These duties come from a discussion draft and await confirmation by the next board.",
